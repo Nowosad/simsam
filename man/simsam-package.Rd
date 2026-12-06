@@ -8,6 +8,14 @@
 \description{
 Provides tools to simulate and sample spatial data. Additional tools for creating various spatial proxies are also included.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://jakubnowosad.com/simsam/}
+  \item Report bugs at \url{https://github.com/Nowosad/simsam/issues}
+}
+
+}
 \author{
 \strong{Maintainer}: Jakub Nowosad \email{nowosad.jakub@gmail.com} (\href{https://orcid.org/0000-0002-1057-3721}{ORCID})
 
